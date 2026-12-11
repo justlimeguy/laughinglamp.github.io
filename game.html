@@ -6,11 +6,10 @@
   <meta name="theme-color" content="#11131b">
   <meta name="description" content="Play a free browser game on Playroom.">
   <title>Play a game — Playroom</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/styles.css">
   <script src="assets/js/games.js" defer></script>
+  <script src="assets/js/approved-ads.js" defer></script>
+  <script src="assets/js/ads.js" defer></script>
   <script src="assets/js/game-page.js" defer></script>
 </head>
 <body class="game-page">
@@ -22,7 +21,7 @@
   <main class="page-width game-layout">
     <div class="game-main">
       <div class="player-frame" id="player-frame">
-        <iframe id="game-frame" title="Browser game" allow="fullscreen; gamepad" allowfullscreen></iframe>
+        <iframe id="game-frame" title="Browser game" allow="fullscreen; gamepad"></iframe>
         <div class="player-overlay" id="player-error" hidden>We couldn't find that game. <a href="index.html#games">Browse the collection</a>.</div>
       </div>
       <div class="game-toolbar">

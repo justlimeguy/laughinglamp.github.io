@@ -149,7 +149,7 @@
     }
   }
   canvas.addEventListener("pointerdown", point);
-  canvas.addEventListener("pointermove", (event) => { if (game === "pong" && running) point(event); });
+  canvas.addEventListener("pointermove", (event) => { if ((game === "catcher" || game === "pong") && running) point(event); });
   window.addEventListener("keydown", (event) => { keys[event.key] = true; });
   window.addEventListener("keyup", (event) => { keys[event.key] = false; });
   document.querySelector("#start-button").addEventListener("click", start);
