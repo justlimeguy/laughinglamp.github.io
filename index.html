@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#11131b">
+  <meta name="description" content="Find your next favorite free browser game on Playroom.">
+  <title>Playroom — Play something awesome</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/games.js" defer></script>
+  <script src="assets/js/ads.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="Playroom home"><span class="brand-mark">P</span>playroom<span class="brand-dot">.</span></a>
+    <nav class="top-nav" aria-label="Main navigation">
+      <a class="nav-link active" href="#games">Games</a>
+      <a class="nav-link" href="#new-games">New</a>
+    </nav>
+    <div class="top-actions">
+      <label class="search-box" for="game-search">
+        <span aria-hidden="true">⌕</span>
+        <input id="game-search" type="search" placeholder="Search games..." autocomplete="off">
+        <kbd>⌘ K</kbd>
+      </label>
+      <button class="icon-button" id="theme-toggle" type="button" aria-label="Switch to light theme" title="Toggle theme"><span aria-hidden="true">☼</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero page-width" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <span class="eyebrow"><span class="live-dot"></span> YOUR NEXT FAVORITE GAME IS HERE</span>
+        <h1 id="hero-title">A little play<br>goes a <span>long way.</span></h1>
+        <p>Take a break, find your flow, and play something awesome. No downloads. Just good games.</p>
+        <a class="button button-primary" href="#games">Explore games <span aria-hidden="true">→</span></a>
+        <div class="hero-note"><span class="note-avatars" aria-hidden="true"><i>✦</i><i>●</i><i>▲</i></span><span>Good games. Good vibes. Always free.</span></div>
+      </div>
+      <div class="hero-art" aria-label="Featured game: Neon Drift">
+        <div class="art-glow"></div>
+        <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+        <div class="hero-star star-one">✦</div><div class="hero-star star-two">✧</div>
+        <div class="hero-game-icon">⚡</div>
+        <div class="art-label"><span class="art-label-tag">FEATURED GAME</span><strong>Neon Drift</strong><span>Ride the glow. Own the night.</span></div>
+        <a class="play-float" href="game.html?id=neon-drift" aria-label="Play Neon Drift">▶</a>
+      </div>
+    </section>
+
+    <section class="page-width ad-wrap" aria-label="Advertisement space">
+      <div class="ad-slot" data-ad-slot="homepage-banner"></div>
+    </section>
+
+    <section class="page-width library-section" id="games">
+      <div class="section-heading">
+        <div><span class="eyebrow">THE GOOD STUFF</span><h2>Find your game<span class="heading-dot">.</span></h2></div>
+        <a class="text-link" href="#games" id="browse-all">Browse all <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="category-list" id="category-filters" aria-label="Filter games by category"></div>
+      <div class="game-grid" id="popular-games" aria-live="polite"></div>
+      <p class="empty-state" id="empty-state" hidden>No games found. Try another search or category.</p>
+    </section>
+
+    <section class="page-width new-section" id="new-games">
+      <div class="section-heading">
+        <div><span class="eyebrow">FRESH OFF THE PRESS</span><h2>Just landed<span class="heading-dot">.</span></h2></div>
+        <span class="section-caption">The newest additions to the collection</span>
+      </div>
+      <div class="game-grid new-grid" id="recent-games"></div>
+    </section>
+
+    <section class="page-width about-strip">
+      <div class="about-icon">✳</div><div><h2>Made for your kind of break.</h2><p>Pick a game, settle in, and make a few minutes yours.</p></div><a class="button button-outline" href="#games">Find your next game <span aria-hidden="true">→</span></a>
+    </section>
+  </main>
+  <footer class="footer page-width"><a class="brand footer-brand" href="index.html"><span class="brand-mark">P</span>playroom<span class="brand-dot">.</span></a><span>Small games. Big breaks.</span><span>© <span id="year"></span> Playroom</span></footer>
+</body>
+</html>

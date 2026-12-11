@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Playroom Mini Game</title>
+  <link rel="stylesheet" href="../../assets/css/play.css">
+  <script src="../../assets/js/play.js" defer></script>
+</head>
+<body>
+  <main class="game-shell">
+    <canvas id="game-canvas" aria-label="Playable mini game"></canvas>
+    <div class="hud"><span id="game-name">PLAYROOM</span><span>SCORE <b id="score">0</b></span></div>
+    <div class="start-panel" id="start-panel">
+      <span class="panel-spark">✦</span><h1 id="panel-title">Ready?</h1>
+      <p id="panel-copy">Collect as many glowing orbs as you can.</p>
+      <button id="start-button" type="button">Let's play <span>→</span></button>
+    </div>
+    <div class="game-hint" id="game-hint">TAP THE GLOWING ORBS</div>
+  </main>
+</body>
+</html>
