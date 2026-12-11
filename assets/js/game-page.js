@@ -19,6 +19,10 @@
   if (!game) {
     frame.hidden = true;
     error.hidden = false;
+    document.querySelector(".game-toolbar").hidden = true;
+    document.querySelector(".game-description").hidden = true;
+    document.querySelector(".how-to-play").hidden = true;
+    document.querySelector(".game-sidebar").hidden = true;
     document.title = "Game not found — Playroom";
     return;
   }
